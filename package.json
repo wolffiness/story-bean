@@ -39,7 +39,7 @@
 	"devDependencies": {
 		"@nuxt/eslint": "^1.15.2",
 		"@types/cloudflare-turnstile": "^0.2.2",
-		"prettier": "^3.8.4",
+		"prettier": "^3.10.2",
 		"supabase": "^2.108.0"
 	},
 	"allowScripts": {
