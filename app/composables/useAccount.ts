@@ -18,7 +18,7 @@ export const useAccount = () => {
 
 	const verificationEmail = useState<string | null>(
 		'verification_email',
-		() => null,
+		() => null
 	)
 
 	const signUp = async (email: string, password: string, token: string) => {
@@ -40,7 +40,7 @@ export const useAccount = () => {
 	const logIn = async (
 		email: string,
 		password: string,
-		token?: string | undefined,
+		token?: string | undefined
 	) => {
 		const input = {
 			email: email,
