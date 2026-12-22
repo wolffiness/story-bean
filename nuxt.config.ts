@@ -6,6 +6,7 @@ export default defineNuxtConfig({
 		'@nuxtjs/turnstile',
 		'@nuxt/eslint',
 		'@nuxtjs/html-validator',
+		'@nuxtjs/i18n',
 	],
 
 	alias: {
@@ -41,9 +42,9 @@ export default defineNuxtConfig({
 		{
 			path: '~/components',
 		},
-		{
-			path: '~/features',
-		},
+		// {
+		// 	path: '~/features',
+		// },
 	],
 
 	supabase: {
