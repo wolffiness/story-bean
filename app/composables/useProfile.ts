@@ -24,7 +24,7 @@ export const useProfile = () => {
 	}
 
 	const getProfile = async (
-		profileId: Profile['Row']['profile_id'] | undefined,
+		profileId: Profile['Row']['profile_id'] | undefined
 	) => {
 		if (!profile.value && profileId) {
 			const { data } = await supabase

@@ -8,7 +8,7 @@ export const useSettings = () => {
 	const settings = useState<AllHeadings | null>('settings', () => null)
 	const activeHeading = useState<HeadingKeys | null>(
 		'activeHeading',
-		() => null,
+		() => null
 	)
 
 	const setSettings = (user: User | null) => {

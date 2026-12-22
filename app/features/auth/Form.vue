@@ -14,7 +14,7 @@ const email = ref('')
 const password = ref('')
 const token = ref('')
 const submitDisabled = computed(() =>
-	!email.value || !password.value ? true : false,
+	!email.value || !password.value ? true : false
 )
 </script>
 

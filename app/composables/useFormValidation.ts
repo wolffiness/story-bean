@@ -48,7 +48,9 @@ export const useFormValidation = () => {
 
 			if (!val.match(passwordRegex)) {
 				feedback.value[input.id as FeedbackKeys] = {
-					msg: `${feedbackConfig['invalid-password'].split('<ul>')[0]}${validatePassword(val)}`,
+					msg: `${
+						feedbackConfig['invalid-password'].split('<ul>')[0]
+					}${validatePassword(val)}`,
 				}
 				return
 			}
@@ -82,7 +84,7 @@ export const useFormValidation = () => {
 			switch (true) {
 				case rule.includes('8 characters long'):
 					validation.push(
-						`${checkCriteria(val, /[A-Za-z\d@$!%*?&]{8,}/g)}${rule}`,
+						`${checkCriteria(val, /[A-Za-z\d@$!%*?&]{8,}/g)}${rule}`
 					)
 
 					break
@@ -135,7 +137,9 @@ export const useFormValidation = () => {
 			case log.includes('Password should contain'):
 				if (input?.password) {
 					feedback.value.password = {
-						msg: `${feedbackConfig['invalid-password'].split('<ul>')[0]}${validatePassword(input?.password)}`,
+						msg: `${
+							feedbackConfig['invalid-password'].split('<ul>')[0]
+						}${validatePassword(input?.password)}`,
 					}
 				} else {
 					feedback.value.password = { msg: feedbackConfig['invalid-password'] }
