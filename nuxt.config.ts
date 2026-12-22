@@ -52,12 +52,24 @@ export default defineNuxtConfig({
 		key: process.env.NUXT_PUBLIC_SUPABASE_KEY,
 
 		redirectOptions: {
-			login: '/',
-			callback: '/',
+			login: '/website',
+			callback: '/website',
 			// login: '/website',
 			// callback: '/confirm',
 			// exclude: ['/website/**'],
 		},
+	},
+
+	i18n: {
+		locales: [
+			{ code: 'en', name: 'English', files: ['en/en.json'] },
+			{
+				code: 'pseudo',
+				name: 'Pseudo localization',
+				files: ['pseudo/pseudo.json'],
+			},
+		],
+		defaultLocale: 'en',
 	},
 
 	turnstile: {

@@ -12,22 +12,19 @@ useHead({
 
 <template>
 	<main id="website">
-		<section
-			id="hero"
-			class="w-100 d-flex flex-col align-center shadow-md bg-accent"
-		>
-			<div class="w-max d-flex flex-col align-center">
+		<section id="hero" class="shadow-md bg-accent">
+			<div class="d-flex flex-col align-center">
 				<UiImg alt="Logo" :src="logoImg" />
 
 				<div class="d-flex flex-col align-center gap-2">
 					<div class="d-flex flex-col gap-05">
-						<h1>Story Bean</h1>
-						<p>A virtual café to come together and write your stories.</p>
+						<h1>{{ $t('website-hero-h1') }}</h1>
+						<p>{{ $t('website-hero-p') }}</p>
 					</div>
 
 					<div class="d-flex gap-1">
 						<UiButton :is-link="true" href="/website/signup" btn-type="primary">
-							Sign up
+							{{ $t('website-hero-btn-signup') }}
 						</UiButton>
 
 						<UiButton
@@ -35,16 +32,31 @@ useHead({
 							href="/website/login"
 							btn-type="secondary"
 						>
-							Log in
+							{{ $t('website-hero-btn-login') }}
 						</UiButton>
 					</div>
 				</div>
 			</div>
 		</section>
 	</main>
+	<footer id="website-footer">
+		<div><UiLang /></div>
+	</footer>
 </template>
 
 <style lang="scss">
+#website section,
+footer#website-footer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+
+	& > div {
+		max-width: var(--max-width);
+	}
+}
+
 #website {
 	#hero {
 		padding: 3em 0;
@@ -85,6 +97,13 @@ useHead({
 				}
 			}
 		}
+	}
+}
+
+footer#website-footer {
+	background-color: var(--bg-dark);
+	& > div {
+		width: 100%;
 	}
 }
 </style>
