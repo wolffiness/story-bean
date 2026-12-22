@@ -9,7 +9,5 @@ useHead({
 </script>
 
 <template>
-	<div class="w-page d-grid fr-col gap-gutter">
-		<AuthSignUp />
-	</div>
+	<div class="w-page d-grid fr-col gap-gutter">placeholder</div>
 </template>
